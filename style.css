@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+	--cor-fundo: #000000;
+	--cor-principal: #000000;
+	--cor-secundaria: #393b4d;
+	--cor-destaque: #6cddff;
+	--cor-texto: #00d7fd;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	background-color: var(--cor-fundo);
+	color: var(--cor-texto);
+	font-family: "Space Grotesk", sans-serif;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+	padding: 24px;
+}
+
+.caixa-principal {
+	background-color: var(--cor-principal);
+	width: min(100%, 760px);
+	min-height: 440px;
+	text-align: center;
+	padding: clamp(28px, 5vw, 56px);
+	border: 1px solid var(--cor-secundaria);
+	border-radius: 24px;
+	box-shadow: 0 18px 50px rgba(0, 215, 253, 0.12);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 28px;
+}
+
+h1 {
+	color: var(--cor-destaque);
+	margin: 0;
+	font-size: clamp(1.8rem, 4vw, 2.8rem);
+	line-height: 1.1;
+}
+
+.caixa-perguntas {
+	font-size: clamp(1rem, 2vw, 1.2rem);
+	line-height: 1.6;
+}
+
+.caixa-alternativas {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	width: 100%;
+}
+
+button {
+	background-color: var(--cor-secundaria);
+	color: var(--cor-destaque);
+	font: inherit;
+	border: none;
+	border-radius: 15px;
+	padding: 16px 20px;
+	width: 100%;
+	line-height: 1.35;
+	cursor: pointer;
+	transition: background-color 0.3s;
+}
+
+button:hover {
+	background-color: var(--cor-destaque);
+	color: var(--cor-secundaria);
+}
+
+.caixa-resultado p {
+	margin: 0;
+	line-height: 1.6;
+}
+
+@media (max-width: 520px) {
+	body {
+		padding: 14px;
+	}
+
+	.caixa-principal {
+		min-height: 0;
+		padding: 28px 20px;
+		border-radius: 18px;
+		gap: 22px;
+	}
+}
